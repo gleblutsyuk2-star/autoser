@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "Premium landing page for DrivePro auto service center",
   "scripts": {
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "build": "echo 'No build step required'"
   },
   "dependencies": {}
 }
