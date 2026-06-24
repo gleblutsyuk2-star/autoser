@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DrivePro: Премиальный сервис для BMW, Mercedes, Audi | Ремонт и Диагностика</title>
+    <meta name="description" content="Премиальный автотехцентр DrivePro: профессиональный ремонт и комплексная диагностика европейских и японских автомобилей. Гарантия 2 года, дилерское оборудование, фиксированные цены.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Mobile Header Actions -->
+    <div class="mobile-actions-bar" id="mobileActionsBar">
+        <a href="tel:+78005553535" class="mobile-action-btn mobile-call-btn" id="mobCallBtn">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            Позвонить
+        </a>
+        <a href="#booking" class="mobile-action-btn mobile-book-btn" id="mobBookBtn">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            Записаться
+        </a>
+    </div>
+
+    <!-- Header Section -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="#" class="logo" id="headerLogo">
+                <span class="logo-text">Drive<span class="text-accent">Pro</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#services" class="nav-link" id="navLinkServices">Услуги</a>
+                <a href="#about" class="nav-link" id="navLinkAbout">Преимущества</a>
+                <a href="#cases" class="nav-link" id="navLinkCases">Кейсы</a>
+                <a href="#reviews" class="nav-link" id="navLinkReviews">Отзывы</a>
+                <a href="#faq" class="nav-link" id="navLinkFaq">FAQ</a>
+                <a href="#contacts" class="nav-link" id="navLinkContacts">Контакты</a>
+            </nav>
+
+            <div class="header-contacts">
+                <div class="phone-block">
+                    <a href="tel:+78005553535" class="phone-link" id="headerPhone">+7 (800) 555-35-35</a>
+                    <span class="work-time">Ежедневно: 09:00 - 21:00</span>
+                </div>
+                <a href="#booking" class="btn btn-header" id="headerCallBtn">Заказать звонок</a>
+            </div>
+
+            <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section (Premium Veluxe Split Layout) -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title" id="heroTitle">DrivePro: Премиальный сервис для <span class="text-glow">BMW, Mercedes, Audi</span></h1>
+                <p class="hero-subtitle">Сохраняем дилерские стандарты качества и заводскую гарантию по цене до 40% ниже. Прозрачная смета и видеоотчет о ходе работ.</p>
+                
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary" id="heroBookBtn">Записаться на диагностику</a>
+                    <a href="#quiz" class="btn btn-outline" id="heroQuizBtn">Рассчитать стоимость ремонта</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Statistics Section -->
+    <section class="stats-section section-padding" id="about">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card glass-panel text-center">
+                    <div class="stat-num" data-val="8">0</div>
+                    <div class="stat-title">лет специализации</div>
+                    <p class="stat-desc">на марках BMW, Mercedes-Benz и Audi с 2018 года</p>
+                </div>
+                <div class="stat-card glass-panel text-center">
+                    <div class="stat-num" data-val="10000">0</div>
+                    <div class="stat-title">обслуженных авто</div>
+                    <p class="stat-desc">Доверие владельцев премиальных автомобилей</p>
+                </div>
+                <div class="stat-card glass-panel text-center">
+                    <div class="stat-num" data-val="12">0</div>
+                    <div class="stat-title">постов обслуживания</div>
+                    <p class="stat-desc">Прием в день обращения без очередей</p>
+                </div>
+                <div class="stat-card glass-panel text-center">
+                    <div class="yandex-rating-widget">
+                        <div class="rating-val">4.9</div>
+                        <div class="rating-stars">★★★★★</div>
+                        <div class="rating-platform">Яндекс.Карты</div>
+                    </div>
+                    <div class="stat-title">на Яндекс.Картах</div>
+                    <p class="stat-desc">250+ реальных отзывов от владельцев</p>
+                </div>
+            </div>
+
+            <div class="partners-logos" id="partnersLogos">
+                <div class="partner-logo">BMW Specialist</div>
+                <div class="partner-logo">Mercedes Partner</div>
+                <div class="partner-logo">Audi Service</div>
+                <div class="partner-logo">Castrol Authorized</div>
+                <div class="partner-logo">Brembo Official</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding" id="services">
+        <div class="container">
+            <div class="services-split-layout">
+                <!-- Left Side: Interactive List with detailed icons and descriptions -->
+                <div class="services-menu-side" id="servicesMenu">
+                    <!-- Item 1: Диагностика -->
+                    <div class="service-menu-item active" data-service="1">
+                        <div class="service-menu-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                        </div>
+                        <div class="service-menu-text">
+                            <span class="service-menu-title">Диагностика</span>
+                            <span class="service-menu-desc">Компьютерная диагностика всех систем автомобиля</span>
+                        </div>
+                        <span class="service-menu-arrow">→</span>
+                    </div>
+
+                    <!-- Item 2: ТО -->
+                    <div class="service-menu-item" data-service="2">
+                        <div class="service-menu-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <div class="service-menu-text">
+                            <span class="service-menu-title">Техническое обслуживание</span>
+                            <span class="service-menu-desc">Регламентное ТО с использованием оригинальных материалов</span>
+                        </div>
+                        <span class="service-menu-arrow">→</span>
+                    </div>
+
+                    <!-- Item 3: Ремонт двигателя -->
+                    <div class="service-menu-item" data-service="3">
+                        <div class="service-menu-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v4M14 6H8a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2zM4 10H2v4h2M22 10h-2v4h2M12 18v4M10 22h4"/></svg>
+                        </div>
+                        <div class="service-menu-text">
+                            <span class="service-menu-title">Ремонт двигателя</span>
+                            <span class="service-menu-desc">Ремонт и обслуживание двигателей любой сложности</span>
+                        </div>
+                        <span class="service-menu-arrow">→</span>
+                    </div>
+
+                    <!-- Item 4: Ремонт АКПП -->
+                    <div class="service-menu-item" data-service="4">
+                        <div class="service-menu-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                        </div>
+                        <div class="service-menu-text">
+                            <span class="service-menu-title">Ремонт АКПП</span>
+                            <span class="service-menu-desc">Диагностика и ремонт автоматических коробок передач</span>
+                        </div>
+                        <span class="service-menu-arrow">→</span>
+                    </div>
+
+                    <!-- Item 5: Подвеска -->
+                    <div class="service-menu-item" data-service="5">
+                        <div class="service-menu-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3M9 5h6M9 19h6M12 19v3M9 8h6l-6 3h6l-6 3h6l-6 3h6"/></svg>
+                        </div>
+                        <div class="service-menu-text">
+                            <span class="service-menu-title">Подвеска</span>
+                            <span class="service-menu-desc">Диагностика и ремонт подвески, ходовой части</span>
+                        </div>
+                        <span class="service-menu-arrow">→</span>
+                    </div>
+
+                    <!-- Item 6: Электрика -->
+                    <div class="service-menu-item" data-service="6">
+                        <div class="service-menu-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        </div>
+                        <div class="service-menu-text">
+                            <span class="service-menu-title">Электрика</span>
+                            <span class="service-menu-desc">Ремонт электрооборудования и электронных систем</span>
+                        </div>
+                        <span class="service-menu-arrow">→</span>
+                    </div>
+                </div>
+
+                <!-- Right Side: Interactive Preview Display with splits -->
+                <div class="services-preview-side" id="servicesPreview">
+                    <!-- Panel 1: Диагностика -->
+                    <div class="service-preview-panel active" data-panel="1">
+                        <div class="service-preview-info">
+                            <div class="service-preview-main-content">
+                                <div class="service-preview-header">
+                                    <div class="service-preview-icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                                    </div>
+                                    <h3 class="service-preview-title">Диагностика</h3>
+                                </div>
+                                <p class="service-preview-desc">Компьютерное сканирование всех систем на дилерском стенде.</p>
+                                <ul class="service-preview-checklist">
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Чтение и расшифровка ошибок
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Проверка двигателя и КПП
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Диагностика электронных блоков
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="service-preview-action-block">
+                                <div class="service-preview-price-block">
+                                    <span class="price-lbl">Стоимость от</span>
+                                    <span class="price-val">2 500 ₽</span>
+                                </div>
+                                <a href="#booking" class="btn btn-primary service-preview-cta">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="service-preview-img-side">
+                            <img src="assets/diagnostics.png" alt="Диагностика" class="service-preview-img">
+                        </div>
+                    </div>
+
+                    <!-- Panel 2: ТО -->
+                    <div class="service-preview-panel" data-panel="2">
+                        <div class="service-preview-info">
+                            <div class="service-preview-main-content">
+                                <div class="service-preview-header">
+                                    <div class="service-preview-icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                                    </div>
+                                    <h3 class="service-preview-title">Техническое обслуживание</h3>
+                                </div>
+                                <p class="service-preview-desc">Регламентное ТО с сохранением заводской гарантии вашего авто.</p>
+                                <ul class="service-preview-checklist">
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Замена моторного масла и фильтров
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Проверка уровней тех. жидкостей
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Сброс межсервисного интервала
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="service-preview-action-block">
+                                <div class="service-preview-price-block">
+                                    <span class="price-lbl">Стоимость от</span>
+                                    <span class="price-val">2 400 ₽</span>
+                                </div>
+                                <a href="#booking" class="btn btn-primary service-preview-cta">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="service-preview-img-side">
+                            <img src="assets/service_oil.png" alt="Техническое обслуживание" class="service-preview-img">
+                        </div>
+                    </div>
+
+                    <!-- Panel 3: Ремонт двигателя -->
+                    <div class="service-preview-panel" data-panel="3">
+                        <div class="service-preview-info">
+                            <div class="service-preview-main-content">
+                                <div class="service-preview-header">
+                                    <div class="service-preview-icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2v4M14 6H8a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2zM4 10H2v4h2M22 10h-2v4h2M12 18v4M10 22h4"/></svg>
+                                    </div>
+                                    <h3 class="service-preview-title">Ремонт двигателя</h3>
+                                </div>
+                                <p class="service-preview-desc">Ремонт бензиновых и дизельных ДВС с долгосрочной гарантией.</p>
+                                <ul class="service-preview-checklist">
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Замена цепей и ремней ГРМ
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Капитальный ремонт и переборка
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Устранение течей масла и ОЖ
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="service-preview-action-block">
+                                <div class="service-preview-price-block">
+                                    <span class="price-lbl">Стоимость от</span>
+                                    <span class="price-val">8 000 ₽</span>
+                                </div>
+                                <a href="#booking" class="btn btn-primary service-preview-cta">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="service-preview-img-side">
+                            <img src="assets/service_timing.png" alt="Ремонт двигателя" class="service-preview-img">
+                        </div>
+                    </div>
+
+                    <!-- Panel 4: Ремонт АКПП -->
+                    <div class="service-preview-panel" data-panel="4">
+                        <div class="service-preview-info">
+                            <div class="service-preview-main-content">
+                                <div class="service-preview-header">
+                                    <div class="service-preview-icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                                    </div>
+                                    <h3 class="service-preview-title">Ремонт АКПП</h3>
+                                </div>
+                                <p class="service-preview-desc">Ремонт автоматических трансмиссий, роботов (DSG) и вариаторов.</p>
+                                <ul class="service-preview-checklist">
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Замена масла и фильтра трансмиссии
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Ремонт гидротрансформаторов
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Ремонт и программирование мехатроников
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="service-preview-action-block">
+                                <div class="service-preview-price-block">
+                                    <span class="price-lbl">Стоимость от</span>
+                                    <span class="price-val">12 000 ₽</span>
+                                </div>
+                                <a href="#booking" class="btn btn-primary service-preview-cta">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="service-preview-img-side">
+                            <img src="assets/service_gearbox.png" alt="Ремонт АКПП" class="service-preview-img">
+                        </div>
+                    </div>
+
+                    <!-- Panel 5: Подвеска -->
+                    <div class="service-preview-panel" data-panel="5">
+                        <div class="service-preview-info">
+                            <div class="service-preview-main-content">
+                                <div class="service-preview-header">
+                                    <div class="service-preview-icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3M9 5h6M9 19h6M12 19v3M9 8h6l-6 3h6l-6 3h6l-6 3h6"/></svg>
+                                    </div>
+                                    <h3 class="service-preview-title">Подвеска</h3>
+                                </div>
+                                <p class="service-preview-desc">Диагностика и ремонт подвески с регулировкой углов на 3D стенде.</p>
+                                <ul class="service-preview-checklist">
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Замена амортизаторов, рычагов и опор
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Ремонт рулевых реек и механизмов
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        3D регулировка сход-развала Hunter
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="service-preview-action-block">
+                                <div class="service-preview-price-block">
+                                    <span class="price-lbl">Стоимость от</span>
+                                    <span class="price-val">2 200 ₽</span>
+                                </div>
+                                <a href="#booking" class="btn btn-primary service-preview-cta">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="service-preview-img-side">
+                            <img src="assets/service_alignment.png" alt="Подвеска" class="service-preview-img">
+                        </div>
+                    </div>
+
+                    <!-- Panel 6: Электрика -->
+                    <div class="service-preview-panel" data-panel="6">
+                        <div class="service-preview-info">
+                            <div class="service-preview-main-content">
+                                <div class="service-preview-header">
+                                    <div class="service-preview-icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                                    </div>
+                                    <h3 class="service-preview-title">Электрика</h3>
+                                </div>
+                                <p class="service-preview-desc">Устранение сложных обрывов проводки и ремонт блоков управления.</p>
+                                <ul class="service-preview-checklist">
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Поиск замыканий и обрывов цепей
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Ремонт ЭБУ и электронных плат
+                                    </li>
+                                    <li>
+                                        <svg class="checkmark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                                        Кодирование и активация опций
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="service-preview-action-block">
+                                <div class="service-preview-price-block">
+                                    <span class="price-lbl">Стоимость от</span>
+                                    <span class="price-val">1 800 ₽</span>
+                                </div>
+                                <a href="#booking" class="btn btn-primary service-preview-cta">Записаться</a>
+                            </div>
+                        </div>
+                        <div class="service-preview-img-side">
+                            <img src="assets/service_electrics.png" alt="Электрика" class="service-preview-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section (With Parallax Background) -->
+    <section class="promo-section section-padding" id="promo">
+        <div class="promo-parallax-overlay"></div>
+        <div class="container promo-container">
+            <div class="promo-card-split glass-panel">
+                <div class="promo-card-info">
+                    <span class="promo-badge"><span class="badge-pulse-dot"></span>Акция этой недели</span>
+                    <h2 class="promo-title">Бесплатная диагностика подвески и купон на 20% скидку на первое ТО!</h2>
+                    <p class="promo-desc">Пройдите плановое обслуживание в DrivePro и получите полную проверку ходовой части на стенде Hunter бесплатно. Стоимость запчастей и работ фиксируется до начала ремонта.</p>
+                    
+                    <!-- Countdown Timer -->
+                    <div class="countdown" id="countdownTimer">
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="days">00</span>
+                            <span class="countdown-label">дней</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="hours">00</span>
+                            <span class="countdown-label">часов</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="minutes">00</span>
+                            <span class="countdown-label">минут</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-num" id="seconds">00</span>
+                            <span class="countdown-label">секунд</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="promo-card-form-wrapper">
+                    <h3 class="form-title">Забронировать предложение</h3>
+                    <p class="form-text">Введите ваш телефон для фиксации персональной скидки.</p>
+                    <form class="hero-lead-form" id="heroLeadForm">
+                        <div class="form-group">
+                            <input type="tel" class="form-input phone-mask" placeholder="+7 (___) ___-__-__" required id="heroLeadPhone">
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="heroLeadSubmit">Получить скидку 20%</button>
+                        <p class="form-privacy">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section section-padding" id="quiz">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Рассчитайте стоимость ремонта за 1 минуту</h2>
+                <p class="section-subtitle">Ответьте на 4 простых вопроса и получите предварительный расчет стоимости и подарок на выбор!</p>
+            </div>
+
+            <div class="quiz-wrapper glass-panel" id="quizContainer">
+                <!-- Progress bar -->
+                <div class="quiz-progress-wrapper">
+                    <div class="quiz-progress-text">Шаг <span id="currentStepNum">1</span> из 4: Выберите марку автомобиля</div>
+                    <div class="quiz-progress-bar-bg">
+                        <div class="quiz-progress-bar" id="quizProgressBar" style="width: 25%;"></div>
+                    </div>
+                </div>
+
+                <div class="quiz-steps-container">
+                    <!-- Step 1: Car Brand -->
+                    <div class="quiz-step active" data-step="1">
+                        <div class="quiz-options-grid">
+                            <label class="quiz-option">
+                                <input type="radio" name="carBrand" value="BMW">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">BMW</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="carBrand" value="Mercedes">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Mercedes-Benz</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="carBrand" value="Audi">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Audi</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="carBrand" value="Porsche">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Porsche</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="carBrand" value="Toyota">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Toyota / Lexus</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="carBrand" value="Other">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Другая марка</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Year of Manufacture -->
+                    <div class="quiz-step" data-step="2">
+                        <div class="quiz-options-grid">
+                            <label class="quiz-option">
+                                <input type="radio" name="carYear" value="newer_than_2020">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Свежее 2020 г.в.</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="carYear" value="2015_2020">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">2015 - 2020 г.в.</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="carYear" value="2010_2015">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">2010 - 2015 г.в.</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="radio" name="carYear" value="older_than_2010">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Старше 2010 г.в.</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Issue/Service -->
+                    <div class="quiz-step" data-step="3">
+                        <div class="quiz-options-grid">
+                            <label class="quiz-option">
+                                <input type="checkbox" name="carIssue" value="diagnostics">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Диагностика неполадки</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="checkbox" name="carIssue" value="maintenance">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Плановое ТО</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="checkbox" name="carIssue" value="chassis">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Ремонт подвески / тормозов</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="checkbox" name="carIssue" value="engine">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Проблема с двигателем / КПП</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="checkbox" name="carIssue" value="electrical">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Электрика / Кондиционер</span>
+                                </span>
+                            </label>
+                            <label class="quiz-option">
+                                <input type="checkbox" name="carIssue" value="not_sure">
+                                <span class="quiz-option-card">
+                                    <span class="quiz-option-selector"></span>
+                                    <span class="quiz-option-title">Не знаю, нужен осмотр мастера</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Choose Gift & Submit Contact -->
+                    <div class="quiz-step" data-step="4">
+                        <div class="quiz-gift-and-contact">
+                            <div class="quiz-gift-choice">
+                                <p class="quiz-sub-title">Выберите ваш гарантированный бонус:</p>
+                                <div class="quiz-gifts-grid">
+                                    <label class="gift-option">
+                                        <input type="radio" name="userGift" value="free_wash" checked>
+                                        <span class="gift-card">
+                                            <span class="gift-option-selector"></span>
+                                            <span class="gift-title">🎁 &nbsp;Бесплатная мойка</span>
+                                        </span>
+                                    </label>
+                                    <label class="gift-option">
+                                        <input type="radio" name="userGift" value="discount_10">
+                                        <span class="gift-card">
+                                            <span class="gift-option-selector"></span>
+                                            <span class="gift-title">🎁 &nbsp;Скидка 10% на работы</span>
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="quiz-contact-form">
+                                <p class="quiz-sub-title">Куда отправить расчет стоимости?</p>
+                                <div class="form-group">
+                                    <input type="text" class="form-input" placeholder="Ваше имя" required id="quizName">
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" class="form-input phone-mask" placeholder="+7 (___) ___-__-__" required id="quizPhone">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation buttons -->
+                <div class="quiz-nav">
+                    <button class="btn btn-outline" id="quizPrevBtn" style="display: none;">Назад</button>
+                    <button class="btn btn-primary" id="quizNextBtn">Далее</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio "Before & After" Section -->
+    <section class="cases-section section-padding" id="cases">
+        <div class="container">
+            <span class="cases-section-tag">Кейсы</span>
+            <div class="cases-header-layout">
+                <div class="cases-header-left">
+                    <h2 class="section-title text-left">Примеры работ</h2>
+                </div>
+                <div class="cases-header-right">
+                    <button class="slider-arrow-btn" id="prevCaseBtn" aria-label="Назад">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                    </button>
+                    <button class="slider-arrow-btn" id="nextCaseBtn" aria-label="Вперед">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="cases-carousel-viewport">
+                <div class="cases-carousel-track" id="casesTrack">
+                    <!-- Case 1: Тормозная система -->
+                    <div class="case-card glass-panel">
+                        <div class="case-visual-col">
+                            <div class="case-comparison-container">
+                                <div class="img-container img-before">
+                                    <img src="assets/brake_before.png" alt="Изношенный тормозной диск (до)">
+                                    <span class="compare-badge badge-before">до</span>
+                                </div>
+                                <div class="img-container img-after">
+                                    <img src="assets/brake_after.png" alt="Новый тормозной диск Brembo (после)">
+                                    <span class="compare-badge badge-after">ПОСЛЕ</span>
+                                </div>
+                                <div class="slider-handle">
+                                    <div class="handle-line"></div>
+                                    <div class="handle-button">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 18 2 12 8 6"></polyline><polyline points="16 6 22 12 16 18"></polyline></svg>
+                                    </div>
+                                    <div class="handle-line"></div>
+                                </div>
+                            </div>
+                            <div class="case-caption">
+                                <div class="case-caption-text">
+                                    <span class="case-caption-title">Замена тормозных дисков и колодок</span>
+                                    <span class="case-caption-model">BMW X5 F15</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="case-info">
+                            <h3 class="case-info-car-title">BMW X5 F15</h3>
+                            <div class="case-details-list">
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Проблема</span>
+                                        <p class="case-detail-text">Биение в руль при торможении на скорости выше 80 км/ч.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Диагностика</span>
+                                        <p class="case-detail-text">Обнаружен критический перегрев тормозных дисков и износ колодок 95%.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Решение</span>
+                                        <p class="case-detail-text">Установлены диски Brembo и колодки TRW. Выполнена чистка и смазка суппортов.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Результат</span>
+                                        <ul class="case-detail-checklist">
+                                            <li>Биение полностью устранено</li>
+                                            <li>Тормозной путь восстановлен</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="case-info-stats">
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Срок выполнения</span>
+                                        <span class="case-info-stat-val">1.5 часа</span>
+                                    </div>
+                                </div>
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect><line x1="12" y1="20" x2="12" y2="4"></line></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Стоимость работ</span>
+                                        <span class="case-info-stat-val text-accent">24 500 ₽</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 2: Двигатель -->
+                    <div class="case-card glass-panel">
+                        <div class="case-visual-col">
+                            <div class="case-comparison-container">
+                                <div class="img-container img-before">
+                                    <img src="assets/engine_before.png" alt="Течь масла (до)">
+                                    <span class="compare-badge badge-before">до</span>
+                                </div>
+                                <div class="img-container img-after">
+                                    <img src="assets/engine_after.png" alt="Чистый двигатель (после)">
+                                    <span class="compare-badge badge-after">ПОСЛЕ</span>
+                                </div>
+                                <div class="slider-handle">
+                                    <div class="handle-line"></div>
+                                    <div class="handle-button">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 18 2 12 8 6"></polyline><polyline points="16 6 22 12 16 18"></polyline></svg>
+                                    </div>
+                                    <div class="handle-line"></div>
+                                </div>
+                            </div>
+                            <div class="case-caption">
+                                <div class="case-caption-text">
+                                    <span class="case-caption-title">Устранение течи клапанной крышки</span>
+                                    <span class="case-caption-model">Mercedes E300 W213</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="case-info">
+                            <h3 class="case-info-car-title">Mercedes E300</h3>
+                            <div class="case-details-list">
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Проблема</span>
+                                        <p class="case-detail-text">Запах гари в салоне, масляные подтеки под капотом.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Диагностика</span>
+                                        <p class="case-detail-text">Сильная течь масла из-под клапанной крышки ДВС на выпускной коллектор.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Решение</span>
+                                        <p class="case-detail-text">Произведена замена оригинальной прокладки крышки, чистка и замывка ДВС.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Результат</span>
+                                        <ul class="case-detail-checklist">
+                                            <li>Течь полностью устранена</li>
+                                            <li>Посторонние запахи ушли</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="case-info-stats">
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Срок выполнения</span>
+                                        <span class="case-info-stat-val">3 часа</span>
+                                    </div>
+                                </div>
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect><line x1="12" y1="20" x2="12" y2="4"></line></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Стоимость работ</span>
+                                        <span class="case-info-stat-val text-accent">9 800 ₽</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 3: Подвеска -->
+                    <div class="case-card glass-panel">
+                        <div class="case-visual-col">
+                            <div class="case-comparison-container">
+                                <div class="img-container img-before">
+                                    <img src="assets/bushing_before.png" alt="Изношенный сайлентблок (до)">
+                                    <span class="compare-badge badge-before">до</span>
+                                </div>
+                                <div class="img-container img-after">
+                                    <img src="assets/bushing_after.png" alt="Новый сайлентблок Lemförder (после)">
+                                    <span class="compare-badge badge-after">ПОСЛЕ</span>
+                                </div>
+                                <div class="slider-handle">
+                                    <div class="handle-line"></div>
+                                    <div class="handle-button">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 18 2 12 8 6"></polyline><polyline points="16 6 22 12 16 18"></polyline></svg>
+                                    </div>
+                                    <div class="handle-line"></div>
+                                </div>
+                            </div>
+                            <div class="case-caption">
+                                <div class="case-caption-text">
+                                    <span class="case-caption-title">Замена сайлентблоков передних рычагов</span>
+                                    <span class="case-caption-model">Porsche Cayenne 958</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="case-info">
+                            <h3 class="case-info-car-title">Porsche Cayenne</h3>
+                            <div class="case-details-list">
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Проблема</span>
+                                        <p class="case-detail-text">Стук при проезде неровностей, люфт в передней подвеске.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Диагностика</span>
+                                        <p class="case-detail-text">Износ и отслоение сайлентблоков передних нижних рычагов.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Решение</span>
+                                        <p class="case-detail-text">Запрессованы новые сайлентблоки Lemförder и сделан 3D сход-развал.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Результат</span>
+                                        <ul class="case-detail-checklist">
+                                            <li>Посторонние стуки устранены</li>
+                                            <li>Стабильность на трассе вернулась</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="case-info-stats">
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Срок выполнения</span>
+                                        <span class="case-info-stat-val">4 часа</span>
+                                    </div>
+                                </div>
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect><line x1="12" y1="20" x2="12" y2="4"></line></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Стоимость работ</span>
+                                        <span class="case-info-stat-val text-accent">18 200 ₽</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 4: АКПП -->
+                    <div class="case-card glass-panel">
+                        <div class="case-visual-col">
+                            <div class="case-comparison-container">
+                                <div class="img-container img-before">
+                                    <img src="assets/gearbox_before.png" alt="Грязное подгоревшее масло и износ (до)">
+                                    <span class="compare-badge badge-before">до</span>
+                                </div>
+                                <div class="img-container img-after">
+                                    <img src="assets/gearbox_after.png" alt="Новое масло ZF LifeguardFluid 8 (после)">
+                                    <span class="compare-badge badge-after">ПОСЛЕ</span>
+                                </div>
+                                <div class="slider-handle">
+                                    <div class="handle-line"></div>
+                                    <div class="handle-button">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 18 2 12 8 6"></polyline><polyline points="16 6 22 12 16 18"></polyline></svg>
+                                    </div>
+                                    <div class="handle-line"></div>
+                                </div>
+                            </div>
+                            <div class="case-caption">
+                                <div class="case-caption-text">
+                                    <span class="case-caption-title">Обслуживание АКПП ZF 8HP</span>
+                                    <span class="case-caption-model">BMW 530d G30</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="case-info">
+                            <h3 class="case-info-car-title">BMW 530d</h3>
+                            <div class="case-details-list">
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Проблема</span>
+                                        <p class="case-detail-text">Резкие переключения и легкие пинки на холодной коробке.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Диагностика</span>
+                                        <p class="case-detail-text">Потемнение масла, загрязнение магнитов поддона продуктами износа.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Решение</span>
+                                        <p class="case-detail-text">Аппаратная замена жидкости ZF LifeguardFluid 8 и замена поддона-фильтра.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Результат</span>
+                                        <ul class="case-detail-checklist">
+                                            <li>Плавная работа передач во всех режимах</li>
+                                            <li>Увеличена надежность узла</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="case-info-stats">
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Срок выполнения</span>
+                                        <span class="case-info-stat-val">2.5 часа</span>
+                                    </div>
+                                </div>
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect><line x1="12" y1="20" x2="12" y2="4"></line></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Стоимость работ</span>
+                                        <span class="case-info-stat-val text-accent">28 500 ₽</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 5: Электрика -->
+                    <div class="case-card glass-panel">
+                        <div class="case-visual-col">
+                            <div class="case-comparison-container">
+                                <div class="img-container img-before">
+                                    <img src="assets/wiring_before.png" alt="Окисленная оборванная проводка (до)">
+                                    <span class="compare-badge badge-before">до</span>
+                                </div>
+                                <div class="img-container img-after">
+                                    <img src="assets/wiring_after.png" alt="Восстановленный загерметизированный жгут (после)">
+                                    <span class="compare-badge badge-after">ПОСЛЕ</span>
+                                </div>
+                                <div class="slider-handle">
+                                    <div class="handle-line"></div>
+                                    <div class="handle-button">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 18 2 12 8 6"></polyline><polyline points="16 6 22 12 16 18"></polyline></svg>
+                                    </div>
+                                    <div class="handle-line"></div>
+                                </div>
+                            </div>
+                            <div class="case-caption">
+                                <div class="case-caption-text">
+                                    <span class="case-caption-title">Ремонт проводки парктроников</span>
+                                    <span class="case-caption-model">Audi Q7 4M</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="case-info">
+                            <h3 class="case-info-car-title">Audi Q7</h3>
+                            <div class="case-details-list">
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Проблема</span>
+                                        <p class="case-detail-text">Отказ парковочного ассистента, ошибка на панели.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Диагностика</span>
+                                        <p class="case-detail-text">Обрыв сигнального провода в жгуте заднего бампера из-за коррозии.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Решение</span>
+                                        <p class="case-detail-text">Локальный ремонт жгута, герметизация разъемов термоусадкой с клеем.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Результат</span>
+                                        <ul class="case-detail-checklist">
+                                            <li>Парктроники работают штатно</li>
+                                            <li>Разъемы защищены от влаги</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="case-info-stats">
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Срок выполнения</span>
+                                        <span class="case-info-stat-val">2 часа</span>
+                                    </div>
+                                </div>
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect><line x1="12" y1="20" x2="12" y2="4"></line></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Стоимость работ</span>
+                                        <span class="case-info-stat-val text-accent">6 400 ₽</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case 6: Техническое обслуживание -->
+                    <div class="case-card glass-panel">
+                        <div class="case-visual-col">
+                            <div class="case-comparison-container">
+                                <div class="img-container img-before">
+                                    <img src="assets/headlight_before.png" alt="Мутная фара Audi (до)">
+                                    <span class="compare-badge badge-before">до</span>
+                                </div>
+                                <div class="img-container img-after">
+                                    <img src="assets/headlight_after.png" alt="Восстановленная фара Audi (после)">
+                                    <span class="compare-badge badge-after">ПОСЛЕ</span>
+                                </div>
+                                <div class="slider-handle">
+                                    <div class="handle-line"></div>
+                                    <div class="handle-button">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 18 2 12 8 6"></polyline><polyline points="16 6 22 12 16 18"></polyline></svg>
+                                    </div>
+                                    <div class="handle-line"></div>
+                                </div>
+                            </div>
+                            <div class="case-caption">
+                                <div class="case-caption-text">
+                                    <span class="case-caption-title">Полировка и бронирование фар</span>
+                                    <span class="case-caption-model">Audi A6 C7</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="case-info">
+                            <h3 class="case-info-car-title">Audi A6 C7</h3>
+                            <div class="case-details-list">
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Проблема</span>
+                                        <p class="case-detail-text">Мутные фары, плохой свет на неосвещенных дорогах.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Диагностика</span>
+                                        <p class="case-detail-text">Множественные царапины и помутнение защитного слоя пластика.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Решение</span>
+                                        <p class="case-detail-text">Восстановление прозрачности полировкой в 3 этапа и оклейка пленкой SunTek.</p>
+                                    </div>
+                                </div>
+                                <div class="case-detail-item">
+                                    <div class="case-detail-icon text-accent">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                    </div>
+                                    <div class="case-detail-content">
+                                        <span class="case-detail-label">Результат</span>
+                                        <ul class="case-detail-checklist">
+                                            <li>Идеальная прозрачность оптики</li>
+                                            <li>Защита от гравия и ультрафиолета</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="case-info-stats">
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Срок выполнения</span>
+                                        <span class="case-info-stat-val">2 часа</span>
+                                    </div>
+                                </div>
+                                <div class="case-info-stat-card">
+                                    <div class="case-info-stat-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect><line x1="12" y1="20" x2="12" y2="4"></line></svg>
+                                    </div>
+                                    <div class="case-info-stat-text">
+                                        <span class="case-info-stat-lbl">Стоимость работ</span>
+                                        <span class="case-info-stat-val text-accent">7 500 ₽</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How We Work Section (Premium Veluxe Accordion Stepper Layout) -->
+    <section class="process-section section-padding" id="process">
+        <div class="container process-layout-split">
+            <!-- Left Side (Hero Sunset Car Visual) -->
+            <div class="process-visual-side">
+                <div class="process-visual-img-wrapper">
+                    <img src="assets/sunset_car.png" alt="Ремонт и обслуживание премиум авто" class="process-visual-img">
+                </div>
+                <div class="process-visual-content">
+                    <h2 class="process-visual-title">ОБСЛУЖИ СВОЙ АВТО ВСЕГО ЗА 3 ПРОСТЫХ ШАГА</h2>
+                    <p class="process-visual-desc">Мы позаботились о том, чтобы ремонт автомобиля был максимально быстрым, прозрачным и комфортным для вас — от первого клика до выдачи ключей.</p>
+                    <a href="#booking" class="btn-pill-cta" id="processBookBtn">
+                        <span>Записаться на сервис</span>
+                        <span class="arrow-circle">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side (Interactive Accordion list) -->
+            <div class="process-accordion-side" id="processStepper">
+                <!-- Step 1 (Initially Active) -->
+                <div class="process-step-card glass-panel active" data-step="1">
+                    <div class="step-card-header">
+                        <h3 class="step-card-title">ЗАПИСЬ И ДИАГНОСТИКА</h3>
+                        <span class="step-card-arrow">↙</span>
+                    </div>
+                    <div class="step-card-body">
+                        <p class="step-card-desc-text">Вы оставляете заявку на сайте или звоните нам. Мы подбираем удобное время. Мастер проводит комплексный 3D-осмотр и компьютерную диагностику в вашем присутствии на современном стенде Hunter.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="process-step-card glass-panel" data-step="2">
+                    <div class="step-card-header">
+                        <h3 class="step-card-title">СОГЛАСОВАНИЕ И РЕМОНТ</h3>
+                        <span class="step-card-arrow">↗</span>
+                    </div>
+                    <div class="step-card-body">
+                        <p class="step-card-desc-text">Мы фиксируем смету и сроки в договоре до начала работ. Никаких скрытых платежей. Мастера выполняют ремонт в чистых боксах, отправляя детальные фото- и видеоотчеты о ходе разборки и сборки узлов в WhatsApp/Telegram.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="process-step-card glass-panel" data-step="3">
+                    <div class="step-card-header">
+                        <h3 class="step-card-title">ПРИЕМКА И ГАРАНТИЯ</h3>
+                        <span class="step-card-arrow">↗</span>
+                    </div>
+                    <div class="step-card-body">
+                        <p class="step-card-desc-text">Вы проверяете результаты работы, забираете старые замененные запчасти (при желании) и получаете полностью обслуженный чистый автомобиль. Мы ставим отметку в сервисную книжку и выдаем гарантийный талон до 2 лет.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us (Veluxe Chess Grid Layout with 3D Cutout details) -->
+    <section class="benefits-section section-padding" id="benefits">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Почему для обслуживания BMW, Mercedes и Audi выбирают DrivePro?</h2>
+                <p class="section-subtitle">Честные условия ремонта, прозрачные процессы и ответственность, закрепленная в договоре.</p>
+            </div>
+
+            <div class="benefits-chess-grid">
+                <!-- Card 1: Black BG, text left, arrow right -->
+                <div class="benefit-chess-card benefit-card-black">
+                    <div class="benefit-chess-header">
+                        <h3 class="benefit-chess-title">Двойной контроль качества</h3>
+                        <p class="benefit-chess-desc">После завершения ремонта мастер цеха проверяет автомобиль по чек-листу из 25 пунктов. Вы получаете полностью исправный и чистый автомобиль.</p>
+                    </div>
+                    <span class="benefit-chess-arrow">↗</span>
+                </div>
+
+                <!-- Card 2: White BG, text left, arrow right -->
+                <div class="benefit-chess-card benefit-card-white">
+                    <div class="benefit-chess-header">
+                        <h3 class="benefit-chess-title">ДИЛЕРСКОЕ ОБОРУДОВАНИЕ 3D</h3>
+                        <p class="benefit-chess-desc">Используем компьютерные стенды Hunter 3D и оригинальные сканеры для максимально точной диагностики автоэлектроники и подвески.</p>
+                    </div>
+                    <span class="benefit-chess-arrow">↗</span>
+                </div>
+
+                <!-- Card 3: Black BG, text left, Cutout Wheel right -->
+                <div class="benefit-chess-card benefit-card-black benefit-card-with-img">
+                    <div class="benefit-chess-header">
+                        <h3 class="benefit-chess-title">OEM-детали и качественные аналоги</h3>
+                        <p class="benefit-chess-desc">Собственный склад оригинальных комплектующих и сертифицированных аналогов (Brembo, Lemförder, TRW) с гарантией от дистрибьютора.</p>
+                    </div>
+                    <div class="benefit-chess-cutout-img-wrapper cutout-wheel-wrapper">
+                        <img src="assets/cutout_wheel.png" alt="Колесный диск и тормоза Brembo" class="benefit-chess-cutout-img">
+                    </div>
+                </div>
+
+                <!-- Card 4: White BG, text left, Cutout Steering right -->
+                <div class="benefit-chess-card benefit-card-white benefit-card-with-img">
+                    <div class="benefit-chess-header">
+                        <h3 class="benefit-chess-title">ПРОЗРАЧНЫЕ СМЕТЫ И ДОГОВОР</h3>
+                        <p class="benefit-chess-desc">Цена фиксируется в заказ-наряде перед началом работ. Никаких навязанных услуг, непредвиденных наценок или сюрпризов.</p>
+                    </div>
+                    <div class="benefit-chess-cutout-img-wrapper cutout-steering-wrapper">
+                        <img src="assets/cutout_steering.png" alt="Руль BMW M Sport" class="benefit-chess-cutout-img">
+                    </div>
+                </div>
+
+                <!-- Card 5: Dark Blue/Gray Gradient BG, logo left, arrow right -->
+                <div class="benefit-chess-card benefit-card-gradient">
+                    <div class="benefit-chess-header">
+                        <div class="benefit-gradient-logo">Drive<span class="text-accent">Pro</span></div>
+                        <h3 class="benefit-chess-title">МОМЕНТАЛЬНЫЙ ВИДЕООТЧЕТ</h3>
+                        <p class="benefit-chess-desc">Отправляем фото и видео процесса разборки, обнаруженных дефектов и сборки деталей напрямую вам в Telegram или WhatsApp.</p>
+                    </div>
+                    <span class="benefit-chess-arrow">↗</span>
+                </div>
+
+                <!-- Card 6: White BG, text left, arrow right -->
+                <div class="benefit-chess-card benefit-card-white">
+                    <div class="benefit-chess-header">
+                        <h3 class="benefit-chess-title">РАСШИРЕННАЯ ГАРАНТИЯ 2 ГОДА</h3>
+                        <p class="benefit-chess-desc">Мы берем полную ответственность и выдаем официальную гарантию на слесарные работы и запчасти до 24 месяцев.</p>
+                    </div>
+                    <span class="benefit-chess-arrow">↗</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="reviews-section section-padding" id="reviews">
+        <div class="container">
+            <div class="reviews-header-layout">
+                <div class="reviews-header-left">
+                    <div class="reviews-tagline-container">
+                        <span class="reviews-tagline-line"></span>
+                        <span class="reviews-tagline-text">ЧТО ГОВОРЯТ КЛИЕНТЫ</span>
+                    </div>
+                    <h2 class="reviews-section-title">ЧТО ГОВОРЯТ<br>НАШИ КЛИЕНТЫ</h2>
+                </div>
+                <div class="reviews-header-right">
+                    <button class="slider-arrow-btn" id="prevReviewBtn" aria-label="Предыдущий отзыв">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                    </button>
+                    <button class="slider-arrow-btn arrow-next" id="nextReviewBtn" aria-label="Следующий отзыв">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Reviews Carousel Viewport -->
+            <div class="reviews-carousel-viewport">
+                <div class="reviews-carousel-track" id="reviewsTrack">
+                    <!-- Card 1 -->
+                    <div class="review-carousel-card glass-panel">
+                        <div class="review-card-layout">
+                            <div class="review-card-img-block">
+                                <img src="assets/reviewer_dmitry.png" alt="Дмитрий Р.">
+                            </div>
+                            <div class="review-card-text-block">
+                                <p class="review-desc-text">Приехал в DrivePro на замену цепи ГРМ. Официалы насчитали космическую сумму и срок в 3 дня. Здесь ребята сделали все за один день. Очень порадовал видеоотчет в Telegram: присылали фотки старой растянутой цепи, процесс выставления меток. Ценник зафиксировали сразу. Машина едет отлично, спасибо!</p>
+                                <div class="review-card-footer">
+                                    <h4 class="review-author-name">Дмитрий Р.</h4>
+                                    <span class="review-author-sub">- Владелец Audi A6 (2020 г.в.)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="review-carousel-card glass-panel">
+                        <div class="review-card-layout">
+                            <div class="review-card-img-block">
+                                <img src="assets/reviewer_elena.png" alt="Елена К.">
+                            </div>
+                            <div class="review-card-text-block">
+                                <p class="review-desc-text">Обслуживаю здесь свой BMW уже второй год. Качество на высоте, очень чистая и аккуратная зона ожидания. Всегда предложат кофе. Для меня очень важна честность: если колодки еще походят пару тысяч км, мастер так и скажет, а не будет заставлять менять прямо сейчас. Очень рекомендую этот автосервис.</p>
+                                <div class="review-card-footer">
+                                    <h4 class="review-author-name">Елена К.</h4>
+                                    <span class="review-author-sub">- Владелица BMW X3 (2018 г.в.)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="review-carousel-card glass-panel">
+                        <div class="review-card-layout">
+                            <div class="review-card-img-block">
+                                <img src="assets/reviewer_vitaly.png" alt="Виталий К.">
+                            </div>
+                            <div class="review-card-text-block">
+                                <p class="review-desc-text">Делал комплексную диагностику и ремонт ходовой (замена рычагов и амортизаторов). Качество запчастей отличное, дали гарантию на 2 года. После ремонта сделали развал-схождение, руль стоит ровно, машина держит дорогу как влитая. Сервисом остался крайне доволен.</p>
+                                <div class="review-card-footer">
+                                    <h4 class="review-author-name">Виталий К.</h4>
+                                    <span class="review-author-sub">- Владелец Mercedes E-Class (2019 г.в.)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantees & Contract Section (With Parallax Background) -->
+    <section class="guarantees-section section-padding" id="guarantees">
+        <div class="guarantees-parallax-overlay"></div>
+        <div class="container guarantees-container">
+            <div class="guarantee-text">
+                <span class="guarantee-tag">Юридические гарантии</span>
+                <h2 class="guarantee-title">Закрепляем все обязательства и цены в официальном договоре</h2>
+                <p class="guarantee-desc">Мы несем полную материальную ответственность за ваш автомобиль во время его нахождения в нашем сервисе. Перед началом любых работ мы подписываем официальный договор, заказ-наряд и фиксируем стоимость.</p>
+                
+                <!-- Highlight banner for 24 months warranty -->
+                <div class="guarantee-highlight-banner">
+                    <div class="highlight-badge-num">24</div>
+                    <div class="highlight-badge-content">
+                        <span class="highlight-badge-main">МЕСЯЦА ОФИЦИАЛЬНОЙ ГАРАНТИИ</span>
+                        <span class="highlight-badge-sub">Расширенная гарантия на все слесарные работы и запчасти, приобретенные в нашем техцентре</span>
+                    </div>
+                </div>
+
+                <div class="guarantee-bullets">
+                    <div class="guarantee-bullet">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span>Официальный заказ-наряд и кассовый чек</span>
+                    </div>
+                    <div class="guarantee-bullet">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span>Сохранение дилерской гарантийной книжки (ставим печать)</span>
+                    </div>
+                    <div class="guarantee-bullet">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span>Полная прозрачность — старые детали возвращаем вам</span>
+                    </div>
+                </div>
+
+                <a href="#" class="btn btn-outline" id="downloadDocBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    Скачать образец договора (PDF, 250 Кб)
+                </a>
+            </div>
+            <div class="guarantee-image-side">
+                <div class="guarantee-car-large-wrapper">
+                    <img src="assets/cutout_guarantee_car.png" alt="Премиальный спорткар DrivePro" class="guarantee-car-large-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Наш автотехцентр изнутри</h2>
+                <p class="section-subtitle">12 чистых боксов, дилерское оборудование и комфортная клиентская зона с кофе-баром и панорамным видом на ремзону.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item glass-panel">
+                    <img src="assets/hero_bg.png" alt="Зона ремонта DrivePro" class="gallery-img">
+                </div>
+                <div class="gallery-item glass-panel">
+                    <img src="assets/diagnostics.png" alt="Диагностический пост" class="gallery-img">
+                </div>
+                <div class="gallery-item glass-panel">
+                    <img src="assets/waiting_zone.png" alt="Зона ожидания для клиентов" class="gallery-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section (Premium Veluxe Style Accordion) -->
+    <section class="faq-section section-padding" id="faq">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ</h2>
+                <p class="section-subtitle">Отвечаем на популярные вопросы наших клиентов</p>
+            </div>
+
+            <div class="faq-accordion-container-veluxe">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item-veluxe">
+                    <button class="faq-question-veluxe" id="faqQ1">
+                        <span class="faq-question-text">Сохраняется ли <strong>гарантия дилера</strong> при ремонте у вас?</span>
+                        <span class="faq-icon-box">
+                            <span class="faq-plus-symbol">+</span>
+                        </span>
+                    </button>
+                    <div class="faq-answer-veluxe">
+                        <p>Да, полностью сохраняется. Наш автотехцентр имеет все необходимые государственные сертификаты соответствия на обслуживание автомобилей европейских и японских марок. Мы ставим официальные отметки в сервисную книжку и выдаем полный пакет документов.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item-veluxe">
+                    <button class="faq-question-veluxe" id="faqQ2">
+                        <span class="faq-question-text">Могу ли я приехать со <strong>своими автозапчастями</strong>?</span>
+                        <span class="faq-icon-box">
+                            <span class="faq-plus-symbol">+</span>
+                        </span>
+                    </button>
+                    <div class="faq-answer-veluxe">
+                        <p>Да, вы можете предоставить свои автозапчасти. Однако в таком случае гарантия до 2 лет распространяется только на выполненные работы, но не на саму деталь. При покупке запчастей у нас мы даем полноценную гарантию «под ключ» на все.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item-veluxe">
+                    <button class="faq-question-veluxe" id="faqQ3">
+                        <span class="faq-question-text">Как я могу <strong>контролировать ход ремонта</strong> машины?</span>
+                        <span class="faq-icon-box">
+                            <span class="faq-plus-symbol">+</span>
+                        </span>
+                    </button>
+                    <div class="faq-answer-veluxe">
+                        <p>Мы предлагаем несколько вариантов. Вы можете лично находиться в ремзоне с соблюдением правил техники безопасности или наблюдать за процессом из комфортной зоны ожидания через панорамное остекление. Также ваш персональный менеджер отправляет детальные фото- и видеоотчеты в мессенджеры.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item-veluxe">
+                    <button class="faq-question-veluxe" id="faqQ4">
+                        <span class="faq-question-text">Сколько времени занимает <strong>плановое ТО</strong>?</span>
+                        <span class="faq-icon-box">
+                            <span class="faq-plus-symbol">+</span>
+                        </span>
+                    </button>
+                    <div class="faq-answer-veluxe">
+                        <p>Стандартное техническое обслуживание (замена масла в двигателе, замена воздушного, салонного и масляного фильтров, а также комплексный осмотр автомобиля) занимает от 45 до 60 минут. Вы сможете комфортно провести это время в нашей зоне ожидания.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item-veluxe">
+                    <button class="faq-question-veluxe" id="faqQ5">
+                        <span class="faq-question-text">Кто именно будет <strong>ремонтировать мой автомобиль</strong>?</span>
+                        <span class="faq-icon-box">
+                            <span class="faq-plus-symbol">+</span>
+                        </span>
+                    </button>
+                    <div class="faq-answer-veluxe">
+                        <p>Вашей машиной будут заниматься профильные мастера со стажем работы в дилерских центрах BMW, Mercedes-Benz или Audi от 7 лет. Все специалисты регулярно проходят курсы повышения квалификации по техническим регламентам этих марок.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="faq-item-veluxe">
+                    <button class="faq-question-veluxe" id="faqQ6">
+                        <span class="faq-question-text">Все ли расходники и детали <strong>есть в наличии</strong> или их нужно заказывать?</span>
+                        <span class="faq-icon-box">
+                            <span class="faq-plus-symbol">+</span>
+                        </span>
+                    </button>
+                    <div class="faq-answer-veluxe">
+                        <p>Около 85% востребованных деталей и расходных материалов для ТО находятся на нашем собственном складе. Если требуется редкая деталь, мы доставляем ее в течение 2–4 часов со складов наших партнеров-дистрибьюторов.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 7 -->
+                <div class="faq-item-veluxe">
+                    <button class="faq-question-veluxe" id="faqQ7">
+                        <span class="faq-question-text">Можно ли оплатить ремонт по <strong>безналичному расчету</strong> (для юрлиц)?</span>
+                        <span class="faq-icon-box">
+                            <span class="faq-plus-symbol">+</span>
+                        </span>
+                    </button>
+                    <div class="faq-answer-veluxe">
+                        <p>Да, мы работаем как с физическими, так и с юридическими лицами. Вы можете оплатить услуги наличными, картой, через СБП или по безналичному расчету. Мы предоставляем полный пакет закрывающих документов для бухгалтерии.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contacts & Maps Section -->
+    <section class="contacts-section" id="contacts">
+        <div class="contacts-map-container" id="mapPlaceholder">
+            <div class="custom-map">
+                <div class="map-overlay">
+                    <div class="map-card glass-panel">
+                        <h4 class="map-card-title">DrivePro Москва</h4>
+                        <p class="map-card-text">📍 Автомобильный проезд, д. 8, стр. 2</p>
+                        <p class="map-card-text">📞 +7 (800) 555-35-35</p>
+                        <p class="map-card-text">⏰ 09:00 - 21:00 (Без выходных)</p>
+                        <div class="map-card-actions">
+                            <a href="https://yandex.ru/maps/?rtext=~55.730385,37.703209" target="_blank" class="btn btn-primary btn-sm" id="routeBtn">Построить маршрут</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Interactive Yandex Map with premium dark-mode styling -->
+                <div class="map-grid-bg">
+                    <iframe src="https://yandex.ru/map-widget/v1/?ll=37.703209%2C55.730385&amp;z=16&amp;pt=37.703209%2C55.730385%2Cpm2rdl" class="contacts-map-iframe" allowfullscreen="true" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unified Booking & Lead Section (With Parallax Background) -->
+    <section class="footer-lead-section" id="booking">
+        <div class="footer-lead-parallax" style="background-image: url('assets/highway_divider.png');"></div>
+        <div class="footer-lead-overlay"></div>
+        <div class="container footer-lead-container">
+            <div class="footer-lead-text-block">
+                <span class="guarantee-tag" style="color: var(--color-accent); font-weight: 700; display: inline-block; margin-bottom: 10px;">Заявка на сервис</span>
+                <h2 class="footer-lead-title">Запишитесь на комплексную диагностику по 45 параметрам</h2>
+                <p class="footer-lead-desc">Проверим ходовую часть, тормозную систему, уровни технических жидкостей и проведем компьютерное сканирование электронных блоков. Вы получите официальный лист диагностики с рекомендациями мастера.</p>
+                
+                <!-- Contact info merged from diagnostic block -->
+                <div class="footer-lead-contacts">
+                    <div class="footer-lead-contact-item">
+                        <span class="lead-contact-icon">📞</span>
+                        <div>
+                            <span class="lead-contact-lbl">Телефон для записи</span>
+                            <a href="tel:+78005553535" class="lead-contact-val">+7 (800) 555-35-35</a>
+                        </div>
+                    </div>
+                    <div class="footer-lead-contact-item">
+                        <span class="lead-contact-icon">📍</span>
+                        <div>
+                            <span class="lead-contact-lbl">Адрес техцентра</span>
+                            <span class="lead-contact-val">г. Москва, Автомобильный проезд, д. 8, стр. 2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-lead-socials">
+                    <a href="#" class="lead-soc-link" aria-label="Discord">Discord</a>
+                    <a href="#" class="lead-soc-link" aria-label="YouTube">YouTube</a>
+                    <a href="#" class="lead-soc-link" aria-label="Instagram">Instagram</a>
+                </div>
+            </div>
+
+            <div class="footer-lead-form-block">
+                <form class="footer-lead-form" id="mainBookingForm">
+                    <div class="form-group-veluxe">
+                        <input type="text" class="form-input-veluxe" placeholder="Ваше имя" required id="bookName">
+                    </div>
+                    <div class="form-group-veluxe">
+                        <input type="tel" class="form-input-veluxe phone-mask" placeholder="Номер телефона" required id="bookPhone">
+                    </div>
+
+                    <button type="submit" class="btn-pill-submit" id="bookSubmitBtn">
+                        <span>Забронировать время визита</span>
+                        <span class="arrow-circle-black">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </span>
+                    </button>
+                    <p class="form-privacy text-center" style="margin-top: 10px; font-size: 0.8rem; color: rgba(255,255,255,0.4);">
+                        Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Live Chat Widget (WhatsApp / Telegram) -->
+    <div class="floating-chat-widget" id="chatWidget">
+        <button class="chat-widget-btn" id="chatWidgetBtn" aria-label="Открыть чат">
+            <span class="chat-icon">💬</span>
+            <span class="chat-pulse"></span>
+        </button>
+        <div class="chat-widget-menu glass-panel" id="chatWidgetMenu">
+            <h4 class="chat-menu-title">Начать диалог в чате</h4>
+            <p class="chat-menu-desc">Выберите удобный мессенджер для моментального ответа нашего оператора.</p>
+            <a href="https://wa.me/78005553535" target="_blank" class="chat-menu-item chat-wa">
+                <span class="mess-icon">WA</span> WhatsApp
+            </a>
+            <a href="https://t.me/" target="_blank" class="chat-menu-item chat-tg">
+                <span class="mess-icon">TG</span> Telegram
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer" id="mainFooter">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">Drive<span class="text-accent">Pro</span></span>
+                </a>
+                <p class="footer-desc">Премиальное обслуживание и качественный ремонт немецких и японских автомобилей в Москве.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Telegram">TG</a>
+                    <a href="#" class="social-link" aria-label="WhatsApp">WA</a>
+                    <a href="#" class="social-link" aria-label="YouTube">YT</a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-title">Навигация</h4>
+                <ul class="footer-menu">
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#about">Преимущества</a></li>
+                    <li><a href="#cases">Наши кейсы</a></li>
+                    <li><a href="#reviews">Отзывы клиентов</a></li>
+                    <li><a href="#faq">Вопросы и ответы</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contacts">
+                <h4 class="footer-title">Контакты</h4>
+                <p>📍 г. Москва, ул. Автомобильная, д. 8, стр. 2</p>
+                <p>📞 <a href="tel:+78005553535">+7 (800) 555-35-35</a></p>
+                <p>✉️ <a href="mailto:info@drivepro.ru">info@drivepro.ru</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 DrivePro. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Confirmation Popup Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content glass-panel text-center">
+            <button class="modal-close" id="modalCloseBtn">&times;</button>
+            <div class="modal-icon">✔️</div>
+            <h3 class="modal-title">Заявка успешно отправлена!</h3>
+            <p class="modal-text" id="successModalText">Менеджер свяжется с вами в течение 5 минут для уточнения деталей. Спасибо, что выбрали DrivePro!</p>
+            <button class="btn btn-primary" id="modalOkBtn">Отлично</button>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>

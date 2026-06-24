@@ -1,0 +1,10 @@
+{
+  "name": "drivepro-landing",
+  "version": "1.0.0",
+  "description": "Premium landing page for DrivePro auto service center",
+  "main": "index.html",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {}
+}
